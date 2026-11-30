@@ -1,0 +1,5 @@
+psycopg[binary]
+python-dotenv
+bcrypt
+
+python -m pip install -r requisitos.txt
