@@ -2,4 +2,21 @@ psycopg[binary]
 python-dotenv
 bcrypt
 
+
+EXECUTE ESSES COMANDOS NO TERMINAL:
+
+py -m venv .venv
+
+.\.venv\Scripts\Activate.ps1
+
+CASO ERRO NO COMANDO ACIMA, USE ESSE E TENTE DE NOVO: Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+
+.venv\Scripts\python.exe
+
+python -m pip install --upgrade pip
+
+
+DEPOIS DE EXECUTAR TODOS OS ACIMA, DEIXE APENAS AS 3 PRIMEIRAS LINHAS NESSE ARQUIVO (APAGUE TUDO) E EXECUTE ESSE COMANDO:
+É PARA APAGAR ESSE COMANDO TAMBÉM ANTES DE EXECUTÁ-LO
+
 python -m pip install -r requisitos.txt
